@@ -32,6 +32,8 @@ git이 없으면 GitHub 페이지의 **Code → Download ZIP**으로 받아서 `
 
 Python 3.10 이상이 필요합니다. 폴더(`C:\window-remote`)에서 배치 파일을 더블클릭하면 됩니다.
 
+> Python은 일반 빌드를 써야 합니다. free-threaded 빌드(`python3.13t`)는 Pillow 등이 설치되지 않습니다. `setup.bat`이 설치된 Python 중 맞는 것을 자동으로 고릅니다.
+
 | 파일 | 하는 일 |
 | --- | --- |
 | `setup.bat` | 가상환경(`.venv`)을 만들고 필요한 패키지 설치. 처음 한 번만 |
